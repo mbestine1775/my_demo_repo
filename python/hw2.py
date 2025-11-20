@@ -14,6 +14,8 @@ def exchange(str):
     else:
      return str[len(str)-1] + middle + str[0]
     
+    print ("hello world")
+    
 
 
 
